@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T06:30:32.794Z",
+  "lastUpdated": "2026-12-31T14:52:18.595Z",
   "partidos": [
     {
       "id": "MEX-RSA",
@@ -2725,7 +2725,7 @@
           "jugadores": [
             {
               "num": "23",
-              "nombre": "U. ��akir",
+              "nombre": "U. Çakir",
               "pos": "G",
               "titular": true
             },
@@ -14464,7 +14464,7 @@
             },
             {
               "num": "15",
-              "nombre": "N. González",
+              "nombre": "N. Gonz��lez",
               "pos": "SUB",
               "titular": false
             },
@@ -15234,7 +15234,7 @@
           "jugadores": [
             {
               "num": "16",
-              "nombre": "É. Mendy",
+              "nombre": "��. Mendy",
               "pos": "G",
               "titular": true
             },
